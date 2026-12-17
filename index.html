@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RP Dog's &amp; Burguer's — Cardápio e pedidos</title>
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="ring"><img class="logo" src="logo.png" alt="Logo RP Dog's & Burguer's"></div>
+  <h1 id="nome"></h1>
+  <p class="slogan" id="slogan"></p>
+  <div class="info"><span id="status" class="pill"></span><span class="pill" id="tempo"></span></div>
+  <p class="end" id="endereco"></p>
+  <div class="cta"><a class="btn gold" href="#menu">Ver cardápio</a><a class="btn ghost" id="maps" target="_blank" rel="noopener">📍 Como chegar</a></div>
+</header>
+
+<nav class="cats" id="cats" aria-label="Categorias"></nav>
+
+<div class="layout">
+  <main id="menu"></main>
+  <aside class="cart" id="cart" aria-label="Sacola">
+    <div class="cart-head"><h2>Sua sacola</h2>
+      <button class="x mobile-only" data-close="cart" aria-label="Fechar">✕</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="sum" id="sum"></div>
+    <button class="btn gold block" id="checkoutBtn">Finalizar pedido</button>
+    <button class="link" id="clearBtn">Limpar sacola</button>
+  </aside>
+</div>
+
+<button class="bar" id="bar" hidden></button>
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
