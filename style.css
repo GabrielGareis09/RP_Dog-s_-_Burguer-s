@@ -193,23 +193,51 @@ h1{font-size:clamp(46px,12vw,92px);line-height:.95;margin:22px 0 10px;background
 /* Campo de tipo/sabor das bebidas */
 .field-hint{display:block;color:var(--mute);font-size:12px;margin-top:5px}
 
-/* ===== Categorias: três botões com o mesmo tamanho ===== */
+/* ===== Categorias: botões compactos e com medidas iguais ===== */
 .cats{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
+  display:flex;
+  justify-content:center;
+  align-items:center;
   gap:10px;
-  overflow-x:hidden;
+  overflow-x:auto;
+  padding:9px 12px;
 }
 .cats button{
-  width:100%;
-  min-width:0;
-  min-height:68px;
+  flex:0 0 clamp(82px, 25vw, 112px);
+  width:clamp(82px, 25vw, 112px);
+  min-width:clamp(82px, 25vw, 112px);
+  height:54px;
+  min-height:54px;
   justify-content:center;
   text-align:center;
-  padding:10px 6px 9px;
+  padding:6px 4px;
+  border-radius:14px;
 }
+.cats button b{font-size:20px;line-height:1}
 .cats button span{
   display:block;
   max-width:100%;
-  line-height:1.2;
+  line-height:1.1;
+  font-size:11px;
 }
+
+/* Mais respiro entre as categorias do cardápio */
+#menu > section + section{margin-top:38px}
+
+
+/* ===== Ajuste fino dos botões de categoria e separação ===== */
+.cats{
+  gap:8px;
+  padding:10px 12px;
+}
+.cats button{
+  flex:0 0 clamp(96px, 29vw, 116px);
+  width:clamp(96px, 29vw, 116px);
+  min-width:clamp(96px, 29vw, 116px);
+  height:60px;
+  min-height:60px;
+  padding:7px 5px;
+}
+.cats button b{font-size:22px}
+.cats button span{font-size:12px;line-height:1.15}
+#menu > section + section{margin-top:48px}
